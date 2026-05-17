@@ -1,0 +1,6 @@
+com\loginapp\servlet\CadastroServlet.class
+com\loginapp\dao\ConexaoDB.class
+com\loginapp\dao\UsuarioDAO.class
+com\loginapp\servlet\LogoutServlet.class
+com\loginapp\servlet\LoginServlet.class
+com\loginapp\model\Usuario.class
